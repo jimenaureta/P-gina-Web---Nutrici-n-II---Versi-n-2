@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NUTRIA | Barrita con Inulina</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+<header class="navbar">
+  <div class="logo">
+    <span>🌿</span>
+    <div>
+      <h2>NUTRIA</h2>
+      <p>INULINA + PROTEÍNA</p>
+    </div>
+  </div>
+
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#beneficios">Beneficios</a>
+    <a href="#recetas">Consumo</a>
+    <a href="#ubicacion">Ubicación</a>
+    <a href="#carrito">Carrito</a>
+  </nav>
+
+  <button class="cart-btn" onclick="irCarrito()">🛒 <span id="cartCount">0</span></button>
+</header>
+
+<main id="inicio">
+
+<section class="hero">
+  <div class="hero-text">
+    <span class="mini-title">BARRITA FUNCIONAL</span>
+    <h1>NUTRICIÓN <span>PRÁCTICA</span></h1>
+
+    <p>
+      Barrita de cereal con <b>4 g de proteína</b>, <b>inulina</b>,
+      avena, semillas, frutos secos y base de chocolate.
+    </p>
+
+    <div class="hero-icons">
+      <div>💪 <strong>4 g</strong><small>Proteína</small></div>
+      <div>🌿 <strong>Inulina</strong><small>Fibra prebiótica</small></div>
+      <div>🍫 <strong>Chocolate</strong><small>Base inferior</small></div>
+    </div>
+
+    <button class="btn" onclick="agregarCarrito('Barra individual Nutria', 85)">
+      Comprar prototipo 🛒
+    </button>
+
+    <button class="btn outline" onclick="mostrarBeneficios()">
+      Ver beneficios
+    </button>
+  </div>
+
+  <div class="product-visual">
+    <div class="packaging-card">
+      <div class="packaging-logo">NUTRIA</div>
+      <div class="packaging-sub">Barrita de cereal</div>
+      <div class="packaging-claim">4 g de proteína</div>
+      <div class="packaging-info">Contiene inulina</div>
+      <div class="packaging-weight">25 g</div>
+    </div>
+
+    <div class="product-bar">
+      <div class="bar-top"></div>
+      <div class="bar-chocolate"></div>
+    </div>
+  </div>
+
+  <div class="nutria-card">
+    <h2>NUTRIA</h2>
+    <p>Barrita de cereal con inulina</p>
+
+    <div class="claim-box">
+      <strong>4 g</strong>
+      <span>de proteína</span>
+    </div>
+
+    <div class="claim-list">
+      <p>✓ Contiene inulina</p>
+      <p>✓ Fuente de fibra</p>
+      <p>✓ Base de chocolate</p>
+    </div>
+  </div>
+</section>
+
+<section class="benefits" id="beneficios">
+  <div class="benefit">
+    <span>💪</span>
+    <h3>4 g de proteína</h3>
+    <p>Aporta proteína en una porción práctica de 25 g.</p>
+  </div>
+
+  <div class="benefit">
+    <span>🌿</span>
+    <h3>Contiene inulina</h3>
+    <p>La inulina aporta fibra y valor funcional al producto.</p>
+  </div>
+
+  <div class="benefit">
+    <span>🌾</span>
+    <h3>Cereal y semillas</h3>
+    <p>Elaborada con avena, chía, lino, sésamo, girasol y zapallo.</p>
+  </div>
+
+  <div class="benefit">
+    <span>🍫</span>
+    <h3>Base de chocolate</h3>
+    <p>La parte inferior de la barrita está cubierta con chocolate.</p>
+  </div>
+</section>
+
+<section class="media-row">
+  <div class="fact-card">
+    <h3>¿Sabías esto?</h3>
+    <p>
+      NUTRIA combina proteína, fibra, cereales, semillas, frutos secos e inulina
+      en una barrita práctica de 25 g.
+    </p>
+  </div>
+
+  <div class="gif-card">
+    <div class="gif-fake">NUTRIA</div>
+    <button onclick="playGif()">▶</button>
+  </div>
+</section>
+
+<section class="recipes" id="recetas">
+  <div class="section-title">
+    <h2>FORMAS DE CONSUMIR <span>NUTRIA</span></h2>
+    <button onclick="verMasRecetas()">Ver más ideas ›</button>
+  </div>
+
+  <div class="recipe-grid">
+    <article>
+      <div class="recipe-img img1">
+        <button onclick="guardarReceta('Post entrenamiento')">▶</button>
+      </div>
+      <h3>Post entrenamiento</h3>
+      <p>Una barrita NUTRIA luego de entrenar como snack práctico.</p>
+    </article>
+
+    <article>
+      <div class="recipe-img img2">
+        <button onclick="guardarReceta('Merienda funcional')">▶</button>
+      </div>
+      <h3>Merienda funcional</h3>
+      <p>NUTRIA acompañada con fruta fresca, yogur o café.</p>
+    </article>
+
+    <article>
+      <div class="recipe-img img3">
+        <button onclick="guardarReceta('Snack para llevar')">▶</button>
+      </div>
+      <h3>Snack para llevar</h3>
+      <p>Ideal para facultad, trabajo, gimnasio o actividades al aire libre.</p>
+    </article>
+  </div>
+</section>
+
+<section class="training">
+  <div>
+    <h2>TIPS DE BIENESTAR</h2>
+
+    <div class="tip-box">
+      <button onclick="prevTip()">‹</button>
+      <p id="tipText">Una buena alimentación también debe ser práctica.</p>
+      <button onclick="nextTip()">›</button>
+    </div>
+  </div>
+
+  <div class="training-banner">
+    <h2>ENERGÍA SIMPLE<br>NUTRICIÓN REAL</h2>
+    <p>Con inulina, cereales, semillas y proteína.</p>
+    <button class="btn" onclick="mostrarBeneficios()">Ver beneficios</button>
+  </div>
+</section>
+
+<section class="gym" id="ubicacion">
+  <h2>DISPONIBILIDAD POR PAÍS</h2>
+
+  <div class="location-selector">
+    <div class="country-card">
+      <label for="pais">🌎 País</label>
+      <select id="pais" onchange="actualizarRegiones()">
+        <option value="">Seleccionar país</option>
+        <option value="uy">Uruguay</option>
+        <option value="ar">Argentina</option>
+        <option value="br">Brasil</option>
+        <option value="cl">Chile</option>
+        <option value="py">Paraguay</option>
+      </select>
+    </div>
+
+    <div class="country-card">
+      <label for="region">📍 Departamento / Provincia / Estado</label>
+      <select id="region">
+        <option value="">Seleccione primero un país</option>
+      </select>
+    </div>
+
+    <div class="country-info">
+      <h3>NUTRIA CERCA DE TI</h3>
+      <p>
+        Selecciona tu país y tu departamento, provincia o estado para registrar
+        interés de compra y conocer posibles puntos de venta.
+      </p>
+
+      <button class="btn" onclick="buscarDisponibilidad()">
+        Buscar disponibilidad
+      </button>
+    </div>
+  </div>
+</section>
+
+<section class="shop-cart" id="carrito">
+  <div class="shop">
+    <h2>ELEGÍ TU <span>NUTRIA</span></h2>
+
+    <div class="products">
+      <div class="product">
+        <div class="mini-bar"></div>
+        <h3>Barra individual</h3>
+        <p>25 g</p>
+        <strong>$85</strong>
+        <button onclick="agregarCarrito('Barra individual Nutria', 85)">Agregar 🛒</button>
+      </div>
+
+      <div class="product selected">
+        <div class="mini-pack"></div>
+        <h3>Pack x4</h3>
+        <p>Ahorro 6%</p>
+        <strong>$320</strong>
+        <button onclick="agregarCarrito('Pack x4 Nutria', 320)">Agregar 🛒</button>
+      </div>
+
+      <div class="product">
+        <div class="mini-box"></div>
+        <h3>Pack x8</h3>
+        <p>Ahorro 12%</p>
+        <strong>$610</strong>
+        <button onclick="agregarCarrito('Pack x8 Nutria', 610)">Agregar 🛒</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="cart">
+    <h2>🛒 TU CARRITO</h2>
+    <div id="cartItems"></div>
+
+    <div class="summary">
+      <p>Envío estimado <span id="shipping">$0</span></p>
+      <h3>Total <span id="total">$0</span></h3>
+    </div>
+
+    <form id="checkoutForm">
+      <input id="nombre" placeholder="Nombre" required />
+      <input id="email" type="email" placeholder="Email" required />
+
+      <select id="paisCompra" required onchange="actualizarRegionesCompra()">
+        <option value="">País</option>
+        <option value="uy">Uruguay</option>
+        <option value="ar">Argentina</option>
+        <option value="br">Brasil</option>
+        <option value="cl">Chile</option>
+        <option value="py">Paraguay</option>
+      </select>
+
+      <select id="regionCompra" required>
+        <option value="">Departamento / Provincia / Estado</option>
+      </select>
+
+      <button type="submit">Finalizar intención de compra</button>
+    </form>
+
+    <small>*Este producto aún no está a la venta. Prototipo académico.</small>
+  </div>
+</section>
+
+<section class="interest">
+  <h2>INTERÉS EN <span>NUTRIA</span></h2>
+
+  <div class="interest-grid">
+    <div><span id="totalInteresados">0</span><p>Personas interesadas</p></div>
+    <div><span id="productoTop">Sin datos</span><p>Más elegido</p></div>
+    <div><span id="paisTop">Sin datos</span><p>País con más interés</p></div>
+    <div><span id="regionTop">Sin datos</span><p>Región con más interés</p></div>
+  </div>
+</section>
+
+<section class="table-section">
+  <h2>ÚLTIMOS INTERESADOS</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Nombre</th>
+        <th>País</th>
+        <th>Región</th>
+        <th>Producto</th>
+        <th>Total</th>
+      </tr>
+    </thead>
+    <tbody id="tabla"></tbody>
+  </table>
+</section>
+
+</main>
+
+<div id="modal" class="modal hidden">
+  <div class="modal-content">
+    <h2>¡Gracias por tu intención de compra! 🌿</h2>
+    <p>
+      NUTRIA todavía no está a la venta porque es un prototipo académico.
+      Tu interés fue registrado para generar estadísticas del proyecto.
+    </p>
+    <button onclick="cerrarModal()">Aceptar</button>
+  </div>
+</div>
+
+<footer>
+  <div class="logo">
+    <span>🌿</span>
+    <div>
+      <h2>NUTRIA</h2>
+      <p>INULINA + PROTEÍNA</p>
+    </div>
+  </div>
+
+  <p>© 2026 NUTRIA · Barrita funcional con inulina · Prototipo académico</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
